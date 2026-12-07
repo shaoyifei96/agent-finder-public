@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Finder</title>
+<link rel="stylesheet" href="/xterm.css">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Agent Finder</div>
+  <input id="search" type="search" placeholder="搜索对话、tickets 和 findings…">
+  <label class="toggle">排序 <select id="sortSel"></select></label>
+  <label class="toggle"><input type="checkbox" id="activeOnly"> 只显示有对话的</label>
+  <label class="toggle"><input type="checkbox" id="showAll"> 显示全部历史</label>
+  <button id="choreBtn" title="开一个不属于任何文件夹的对话">＋ 杂事</button>
+  <button id="refreshBtn" title="重新扫描对话记录">↻</button>
+  <span id="status" class="muted"></span>
+  <span id="usage" class="usage muted"></span>
+</header>
+<main class="layout">
+  <nav id="tree" class="tree" aria-label="文件夹"></nav>
+  <div class="splitter" id="splitTree" title="拖动调整宽度，双击恢复"></div>
+  <section id="folder" class="folder"></section>
+  <div class="splitter" id="splitTerms" title="拖动调整宽度，双击恢复"></div>
+  <aside id="terms" class="terms hidden">
+    <div class="termhost" id="termhost"></div>
+    <div class="splitter" id="splitTabs" title="拖动调整宽度，双击恢复"></div>
+    <div class="tabs" id="tabs"></div>
+  </aside>
+</main>
+<script src="/xterm.js"></script>
+<script src="/addon-fit.js"></script>
+<script src="/addon-web-links.js"></script>
+<script src="/marked.js"></script>
+<script src="/purify.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
